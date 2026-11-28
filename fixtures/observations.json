@@ -1,0 +1,186 @@
+{
+  "manifest": [
+    [
+      "oak",
+      "o7",
+      2,
+      "p1",
+      [
+        "b1",
+        "b2"
+      ]
+    ],
+    [
+      "oak",
+      "o7",
+      1,
+      "p1",
+      [
+        "b1"
+      ]
+    ],
+    [
+      "fir",
+      "f2",
+      1,
+      "p1",
+      [
+        "b1"
+      ]
+    ],
+    [
+      "oak",
+      "o8",
+      1,
+      "p2",
+      [
+        "b3"
+      ]
+    ],
+    [
+      "fir",
+      "o8",
+      1,
+      "p1",
+      [
+        "b4"
+      ]
+    ]
+  ],
+  "inventory": [
+    [
+      "disk-x",
+      "b1",
+      "sha256:c1e729217da590641787da1191aeb9d5227a19db90723b029872b9f16c86cc33"
+    ],
+    [
+      "disk-x",
+      "b2",
+      "sha256:3cf5317293c00ecd96ea7c4e5fc07694ec44e2bb2ee09751d5d0cfdfd95bc61f"
+    ],
+    [
+      "disk-y",
+      "b3",
+      "sha256:7c04efccb8310606e0aa634df30b4d4c657ca8ed7afd929f5b13e13fd2a6acf0"
+    ],
+    [
+      "disk-x",
+      "b4",
+      "sha256:72c7fba73d3c77109433a1d86f07e0fcfa80c3558c651bdcb65797438cab1813"
+    ],
+    [
+      "mirror-y",
+      "b1",
+      "sha256:c1e729217da590641787da1191aeb9d5227a19db90723b029872b9f16c86cc33"
+    ]
+  ],
+  "blocks": {
+    "b1": {
+      "keyLabel": "archive-fixture",
+      "iv": "e27aa3b629f9d963d236927e",
+      "ciphertext": "38ed8d9ea4b9b71fb5c77c2b034a3b",
+      "tag": "0d41cc3069662f62888d81ab942895d6",
+      "digest": "sha256:c1e729217da590641787da1191aeb9d5227a19db90723b029872b9f16c86cc33"
+    },
+    "b2": {
+      "keyLabel": "archive-fixture",
+      "iv": "1f3a9db92938e53d5c55fa97",
+      "ciphertext": "b29ae713b2efcf9167b5f7173c45",
+      "tag": "290c8dca8c15e6bcd464708fb05e28a9",
+      "digest": "sha256:3cf5317293c00ecd96ea7c4e5fc07694ec44e2bb2ee09751d5d0cfdfd95bc61f"
+    },
+    "b3": {
+      "keyLabel": "archive-fixture",
+      "iv": "61709ee2c0a3486dc012251f",
+      "ciphertext": "b7ad4a4f817346739c0a2d9483658d",
+      "tag": "3d8aa2080a8e436b876f13ca2f8f92f5",
+      "digest": "sha256:7c04efccb8310606e0aa634df30b4d4c657ca8ed7afd929f5b13e13fd2a6acf0"
+    },
+    "b4": {
+      "keyLabel": "archive-fixture",
+      "iv": "d31a0aef9eb4992579a9e45c",
+      "ciphertext": "58b1fc2737d778d2b638c3fff3f668",
+      "tag": "dde208de8d1ed478e0dbdd8c5f61ae3a",
+      "digest": "sha256:72c7fba73d3c77109433a1d86f07e0fcfa80c3558c651bdcb65797438cab1813"
+    }
+  },
+  "share": {
+    "b1": [
+      "oak/o7@2",
+      "oak/o7@1",
+      "fir/f2@1"
+    ]
+  },
+  "availablePacks": [
+    "p1"
+  ],
+  "arrivals": [
+    [
+      34,
+      "p2"
+    ]
+  ],
+  "orders": [
+    [
+      10,
+      "hold",
+      "h1",
+      "oak/o7@2",
+      "reviewer-a"
+    ],
+    [
+      12,
+      "restore",
+      "r1",
+      "oak",
+      "business"
+    ],
+    [
+      14,
+      "restore",
+      "r2",
+      "oak/o7@2",
+      "review",
+      "reviewer-a"
+    ],
+    [
+      18,
+      "collected",
+      "r1",
+      "oak/o7@2"
+    ],
+    [
+      22,
+      "apply-delete",
+      "oak/o7",
+      "all-versions"
+    ],
+    [
+      28,
+      "release-hold",
+      "h1"
+    ],
+    [
+      34,
+      "restore",
+      "r1",
+      "oak",
+      "business"
+    ],
+    [
+      39,
+      "purged",
+      "disk-x",
+      "b2"
+    ]
+  ],
+  "credentials": {
+    "reviewer-a": [
+      "oak/o7@2"
+    ],
+    "records-admin": [
+      "oak",
+      "fir"
+    ]
+  }
+}
